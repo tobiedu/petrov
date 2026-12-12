@@ -1,0 +1,1001 @@
+alert_id,time,host,user,src_ip,dest_ip,alert_type,severity,mitre_tactic,details
+A0001,2026-12-12 07:02:40,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0002,2026-12-12 07:02:53,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0003,2026-12-12 07:02:53,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0004,2026-12-12 07:02:58,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0005,2026-12-12 07:04:48,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0006,2026-12-12 07:06:09,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0007,2026-12-12 07:06:14,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0008,2026-12-12 07:06:15,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0009,2026-12-12 07:06:22,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0010,2026-12-12 07:08:15,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0011,2026-12-12 07:08:30,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0012,2026-12-12 07:08:42,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0013,2026-12-12 07:09:07,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0014,2026-12-12 07:10:09,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0015,2026-12-12 07:10:10,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0016,2026-12-12 07:10:41,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0017,2026-12-12 07:11:26,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0018,2026-12-12 07:12:40,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0019,2026-12-12 07:14:11,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0020,2026-12-12 07:15:00,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0021,2026-12-12 07:15:11,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0022,2026-12-12 07:15:34,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0023,2026-12-12 07:16:41,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0024,2026-12-12 07:17:38,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0025,2026-12-12 07:20:30,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0026,2026-12-12 07:23:09,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0027,2026-12-12 07:23:14,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0028,2026-12-12 07:24:05,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0029,2026-12-12 07:24:20,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0030,2026-12-12 07:24:27,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0031,2026-12-12 07:25:07,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0032,2026-12-12 07:25:20,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0033,2026-12-12 07:25:30,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0034,2026-12-12 07:25:31,ENG-LAPTOP-02,J.Norm,10.0.1.14,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0035,2026-12-12 07:25:35,ENG-LAPTOP-02,J.Norm,10.0.1.14,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0036,2026-12-12 07:26:23,ENG-LAPTOP-02,J.Norm,10.0.1.14,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0037,2026-12-12 07:26:41,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0038,2026-12-12 07:26:58,ENG-LAPTOP-02,J.Norm,10.0.1.14,,ad_enumeration,2,Discovery,Directory queried for every admin group member
+A0039,2026-12-12 07:27:00,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0040,2026-12-12 07:27:24,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0041,2026-12-12 07:27:50,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0042,2026-12-12 07:28:10,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0043,2026-12-12 07:28:30,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0044,2026-12-12 07:28:51,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0045,2026-12-12 07:29:18,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0046,2026-12-12 07:29:21,ENG-LAPTOP-02,J.Norm,10.0.1.14,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0047,2026-12-12 07:30:28,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0048,2026-12-12 07:30:58,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0049,2026-12-12 07:31:06,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0050,2026-12-12 07:31:31,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0051,2026-12-12 07:31:52,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0052,2026-12-12 07:31:54,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0053,2026-12-12 07:32:13,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0054,2026-12-12 07:32:22,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0055,2026-12-12 07:34:13,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0056,2026-12-12 07:34:18,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0057,2026-12-12 07:35:11,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0058,2026-12-12 07:35:24,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0059,2026-12-12 07:35:26,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0060,2026-12-12 07:35:47,ENG-LAPTOP-01,T.Nora,10.0.1.17,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0061,2026-12-12 07:36:22,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0062,2026-12-12 07:36:58,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0063,2026-12-12 07:37:13,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0064,2026-12-12 07:37:38,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0065,2026-12-12 07:38:24,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0066,2026-12-12 07:38:28,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0067,2026-12-12 07:38:33,ENG-LAPTOP-01,T.Nora,10.0.1.17,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0068,2026-12-12 07:39:02,ENG-LAPTOP-02,J.Norm,10.0.1.14,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0069,2026-12-12 07:40:38,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0070,2026-12-12 07:40:58,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0071,2026-12-12 07:42:07,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0072,2026-12-12 07:46:01,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0073,2026-12-12 07:47:07,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0074,2026-12-12 07:47:31,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0075,2026-12-12 07:48:16,ENG-LAPTOP-02,J.Norm,10.0.1.14,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0076,2026-12-12 07:48:17,ENG-LAPTOP-02,J.Norm,10.0.1.14,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0077,2026-12-12 07:57:26,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0078,2026-12-12 07:57:32,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0079,2026-12-12 07:57:45,IT-LAPTOP-16,C.Patel,10.0.1.24,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0080,2026-12-12 08:00:32,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0081,2026-12-12 08:01:03,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0082,2026-12-12 08:02:51,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0083,2026-12-12 08:02:57,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0084,2026-12-12 08:03:09,HR-LAPTOP-02,S.Moore,10.0.1.46,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0085,2026-12-12 08:03:37,HR-LAPTOP-02,S.Moore,10.0.1.46,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0086,2026-12-12 08:04:05,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0087,2026-12-12 08:04:07,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0088,2026-12-12 08:05:17,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0089,2026-12-12 08:06:14,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0090,2026-12-12 08:06:36,HR-LAPTOP-02,S.Moore,10.0.1.46,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0091,2026-12-12 08:06:56,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0092,2026-12-12 08:07:18,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0093,2026-12-12 08:07:20,IT-LAPTOP-16,C.Patel,10.0.1.24,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0094,2026-12-12 08:10:23,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0095,2026-12-12 08:11:02,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0096,2026-12-12 08:12:18,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0097,2026-12-12 08:12:20,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0098,2026-12-12 08:12:41,HR-LAPTOP-02,S.Moore,10.0.1.46,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0099,2026-12-12 08:13:11,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0100,2026-12-12 08:13:47,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0101,2026-12-12 08:13:47,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0102,2026-12-12 08:14:19,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0103,2026-12-12 08:14:36,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0104,2026-12-12 08:16:15,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0105,2026-12-12 08:16:35,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 22
+A0106,2026-12-12 08:17:53,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0107,2026-12-12 08:18:08,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0108,2026-12-12 08:18:14,HR-LAPTOP-02,S.Moore,10.0.1.46,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0109,2026-12-12 08:19:15,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0110,2026-12-12 08:19:41,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0111,2026-12-12 08:19:55,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0112,2026-12-12 08:20:07,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0113,2026-12-12 08:20:51,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0114,2026-12-12 08:21:38,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0115,2026-12-12 08:21:57,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0116,2026-12-12 08:21:59,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0117,2026-12-12 08:22:18,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0118,2026-12-12 08:22:32,IT-LAPTOP-05,E.Osei,10.0.1.16,,office_spawned_shell,3,Execution,Word spawned cmd.exe
+A0119,2026-12-12 08:22:42,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0120,2026-12-12 08:22:50,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0121,2026-12-12 08:23:18,IT-LAPTOP-16,C.Patel,10.0.1.24,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0122,2026-12-12 08:23:24,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0123,2026-12-12 08:23:52,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0124,2026-12-12 08:24:27,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0125,2026-12-12 08:24:32,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0126,2026-12-12 08:25:53,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0127,2026-12-12 08:26:03,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0128,2026-12-12 08:26:12,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0129,2026-12-12 08:26:21,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0130,2026-12-12 08:26:22,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0131,2026-12-12 08:26:42,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0132,2026-12-12 08:27:02,IT-LAPTOP-16,C.Patel,10.0.1.24,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0133,2026-12-12 08:27:03,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0134,2026-12-12 08:27:34,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0135,2026-12-12 08:27:39,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0136,2026-12-12 08:28:16,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0137,2026-12-12 08:28:49,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0138,2026-12-12 08:28:53,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0139,2026-12-12 08:30:15,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0140,2026-12-12 08:30:23,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0141,2026-12-12 08:30:30,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0142,2026-12-12 08:30:32,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0143,2026-12-12 08:31:13,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0144,2026-12-12 08:32:44,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0145,2026-12-12 08:33:04,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0146,2026-12-12 08:33:40,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0147,2026-12-12 08:34:13,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0148,2026-12-12 08:34:26,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0149,2026-12-12 08:34:26,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0150,2026-12-12 08:34:50,IT-LAPTOP-05,E.Osei,10.0.1.16,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0151,2026-12-12 08:35:05,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0152,2026-12-12 08:35:32,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0153,2026-12-12 08:36:38,IT-LAPTOP-05,E.Osei,10.0.1.16,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0154,2026-12-12 08:37:37,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0155,2026-12-12 08:37:43,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0156,2026-12-12 08:37:48,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0157,2026-12-12 08:37:55,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0158,2026-12-12 08:37:57,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0159,2026-12-12 08:38:09,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0160,2026-12-12 08:38:40,IT-LAPTOP-16,C.Patel,10.0.1.24,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0161,2026-12-12 08:38:49,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0162,2026-12-12 08:38:49,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0163,2026-12-12 08:39:39,IT-LAPTOP-16,C.Patel,10.0.1.24,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0164,2026-12-12 08:40:24,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0165,2026-12-12 08:40:42,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0166,2026-12-12 08:40:44,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 80
+A0167,2026-12-12 08:40:59,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0168,2026-12-12 08:41:09,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0169,2026-12-12 08:41:18,IT-LAPTOP-16,C.Patel,10.0.1.24,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0170,2026-12-12 08:41:19,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0171,2026-12-12 08:41:52,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0172,2026-12-12 08:41:59,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0173,2026-12-12 08:42:02,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0174,2026-12-12 08:42:17,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0175,2026-12-12 08:43:25,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0176,2026-12-12 08:43:45,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0177,2026-12-12 08:44:25,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0178,2026-12-12 08:45:37,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0179,2026-12-12 08:45:47,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0180,2026-12-12 08:46:40,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0181,2026-12-12 08:46:57,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0182,2026-12-12 08:47:34,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0183,2026-12-12 08:47:46,HR-LAPTOP-11,A.Wang,10.0.1.38,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0184,2026-12-12 08:48:30,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0185,2026-12-12 08:49:32,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0186,2026-12-12 08:49:51,HR-LAPTOP-11,A.Wang,10.0.1.38,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0187,2026-12-12 08:52:07,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0188,2026-12-12 08:52:32,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0189,2026-12-12 08:53:59,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 80
+A0190,2026-12-12 08:54:16,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0191,2026-12-12 08:54:26,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0192,2026-12-12 08:54:46,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0193,2026-12-12 08:54:48,FIN-LAPTOP-08,K.Norm,10.0.1.28,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0194,2026-12-12 08:55:42,FIN-LAPTOP-08,K.Norm,10.0.1.28,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0195,2026-12-12 08:55:55,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0196,2026-12-12 08:56:34,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0197,2026-12-12 08:57:24,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0198,2026-12-12 08:57:57,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0199,2026-12-12 08:58:28,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0200,2026-12-12 08:59:27,FIN-LAPTOP-08,K.Norm,10.0.1.28,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0201,2026-12-12 09:00:35,FIN-LAPTOP-08,K.Norm,10.0.1.28,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0202,2026-12-12 09:00:38,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 22
+A0203,2026-12-12 09:00:55,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0204,2026-12-12 09:02:21,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0205,2026-12-12 09:02:30,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0206,2026-12-12 09:04:31,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0207,2026-12-12 09:05:12,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0208,2026-12-12 09:05:44,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0209,2026-12-12 09:05:52,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0210,2026-12-12 09:07:02,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 22
+A0211,2026-12-12 09:07:27,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0212,2026-12-12 09:08:46,FIN-LAPTOP-08,K.Norm,10.0.1.28,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0213,2026-12-12 09:08:50,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0214,2026-12-12 09:08:58,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0215,2026-12-12 09:09:21,FIN-LAPTOP-08,K.Norm,10.0.1.28,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0216,2026-12-12 09:09:28,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0217,2026-12-12 09:10:46,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0218,2026-12-12 09:10:47,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0219,2026-12-12 09:11:33,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0220,2026-12-12 09:13:07,FIN-LAPTOP-08,K.Norm,10.0.1.28,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0221,2026-12-12 09:13:34,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0222,2026-12-12 09:15:17,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0223,2026-12-12 09:15:44,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0224,2026-12-12 09:15:49,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0225,2026-12-12 09:17:28,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0226,2026-12-12 09:19:10,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0227,2026-12-12 09:19:11,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0228,2026-12-12 09:19:25,FIN-LAPTOP-08,K.Norm,10.0.1.28,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0229,2026-12-12 09:25:42,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0230,2026-12-12 09:35:00,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0231,2026-12-12 09:40:18,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0232,2026-12-12 09:41:02,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0233,2026-12-12 09:41:03,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0234,2026-12-12 09:41:14,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0235,2026-12-12 09:41:19,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0236,2026-12-12 09:43:31,HR-LAPTOP-09,A.Moore,10.0.1.32,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0237,2026-12-12 09:45:09,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0238,2026-12-12 09:45:23,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0239,2026-12-12 09:45:31,HR-LAPTOP-09,A.Moore,10.0.1.32,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0240,2026-12-12 09:46:14,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0241,2026-12-12 09:47:55,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0242,2026-12-12 09:48:01,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0243,2026-12-12 09:48:47,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0244,2026-12-12 09:49:44,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0245,2026-12-12 09:49:49,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0246,2026-12-12 09:49:58,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0247,2026-12-12 09:50:16,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0248,2026-12-12 09:50:17,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0249,2026-12-12 09:50:33,HR-LAPTOP-09,A.Moore,10.0.1.32,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0250,2026-12-12 09:50:34,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0251,2026-12-12 09:50:51,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0252,2026-12-12 09:51:08,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0253,2026-12-12 09:51:21,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0254,2026-12-12 09:51:57,HR-LAPTOP-09,A.Moore,10.0.1.32,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0255,2026-12-12 09:52:15,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0256,2026-12-12 09:52:15,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0257,2026-12-12 09:52:23,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0258,2026-12-12 09:52:24,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0259,2026-12-12 09:52:33,HR-LAPTOP-09,A.Moore,10.0.1.32,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0260,2026-12-12 09:52:35,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0261,2026-12-12 09:52:42,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0262,2026-12-12 09:52:49,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0263,2026-12-12 09:53:03,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0264,2026-12-12 09:53:16,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0265,2026-12-12 09:53:47,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0266,2026-12-12 09:54:53,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0267,2026-12-12 09:55:17,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0268,2026-12-12 09:55:17,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0269,2026-12-12 09:55:57,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0270,2026-12-12 09:56:33,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0271,2026-12-12 09:56:40,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0272,2026-12-12 09:57:21,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0273,2026-12-12 09:57:52,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0274,2026-12-12 09:57:57,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0275,2026-12-12 09:58:05,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0276,2026-12-12 09:58:39,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0277,2026-12-12 09:58:50,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0278,2026-12-12 09:58:57,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 80
+A0279,2026-12-12 09:59:01,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0280,2026-12-12 09:59:09,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0281,2026-12-12 09:59:14,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0282,2026-12-12 09:59:22,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0283,2026-12-12 09:59:25,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0284,2026-12-12 09:59:42,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0285,2026-12-12 10:00:16,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0286,2026-12-12 10:02:31,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0287,2026-12-12 10:02:43,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0288,2026-12-12 10:02:59,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0289,2026-12-12 10:03:00,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0290,2026-12-12 10:03:32,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0291,2026-12-12 10:03:38,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0292,2026-12-12 10:03:47,FIN-LAPTOP-05,D.Lee,10.0.1.25,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0293,2026-12-12 10:04:14,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0294,2026-12-12 10:04:38,HR-LAPTOP-09,A.Moore,10.0.1.32,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0295,2026-12-12 10:04:50,FIN-LAPTOP-15,N.Khan,10.0.1.50,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0296,2026-12-12 10:04:59,HR-LAPTOP-09,A.Moore,10.0.1.32,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0297,2026-12-12 10:05:17,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0298,2026-12-12 10:05:31,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0299,2026-12-12 10:05:39,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0300,2026-12-12 10:05:58,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 80
+A0301,2026-12-12 10:06:22,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0302,2026-12-12 10:06:24,FIN-LAPTOP-05,D.Lee,10.0.1.25,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0303,2026-12-12 10:06:52,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0304,2026-12-12 10:07:24,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0305,2026-12-12 10:07:56,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0306,2026-12-12 10:08:32,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0307,2026-12-12 10:09:12,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0308,2026-12-12 10:09:17,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0309,2026-12-12 10:09:21,FIN-LAPTOP-11,M.Wang,10.0.1.29,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0310,2026-12-12 10:09:30,FIN-LAPTOP-11,M.Wang,10.0.1.29,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0311,2026-12-12 10:10:16,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0312,2026-12-12 10:10:17,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0313,2026-12-12 10:10:26,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0314,2026-12-12 10:10:47,FIN-LAPTOP-11,M.Wang,10.0.1.29,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0315,2026-12-12 10:11:25,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 443
+A0316,2026-12-12 10:11:56,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0317,2026-12-12 10:12:01,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0318,2026-12-12 10:13:09,FIN-LAPTOP-11,M.Wang,10.0.1.29,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0319,2026-12-12 10:13:32,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0320,2026-12-12 10:14:35,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0321,2026-12-12 10:14:46,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0322,2026-12-12 10:14:52,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0323,2026-12-12 10:15:18,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0324,2026-12-12 10:15:26,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0325,2026-12-12 10:15:38,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0326,2026-12-12 10:15:39,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0327,2026-12-12 10:16:16,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0328,2026-12-12 10:17:29,FIN-LAPTOP-11,M.Wang,10.0.1.29,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0329,2026-12-12 10:17:57,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0330,2026-12-12 10:18:31,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 443
+A0331,2026-12-12 10:18:56,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0332,2026-12-12 10:19:21,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0333,2026-12-12 10:20:18,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0334,2026-12-12 10:20:35,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0335,2026-12-12 10:20:35,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0336,2026-12-12 10:21:07,FIN-LAPTOP-11,M.Wang,10.0.1.29,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0337,2026-12-12 10:22:20,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0338,2026-12-12 10:22:39,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0339,2026-12-12 10:23:00,FIN-LAPTOP-11,M.Wang,10.0.1.29,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0340,2026-12-12 10:24:05,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0341,2026-12-12 10:24:48,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0342,2026-12-12 10:24:53,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0343,2026-12-12 10:25:31,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0344,2026-12-12 10:25:38,FIN-LAPTOP-11,M.Wang,10.0.1.29,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0345,2026-12-12 10:26:16,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0346,2026-12-12 10:28:13,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0347,2026-12-12 10:29:14,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0348,2026-12-12 10:30:03,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0349,2026-12-12 10:30:27,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0350,2026-12-12 10:30:55,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0351,2026-12-12 10:31:26,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0352,2026-12-12 10:32:22,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0353,2026-12-12 10:32:58,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0354,2026-12-12 10:34:58,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0355,2026-12-12 10:37:08,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0356,2026-12-12 10:37:10,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0357,2026-12-12 10:37:15,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0358,2026-12-12 10:37:46,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0359,2026-12-12 10:37:52,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0360,2026-12-12 10:38:24,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0361,2026-12-12 10:38:38,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0362,2026-12-12 10:38:43,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0363,2026-12-12 10:39:32,IT-LAPTOP-14,R.Gilber,10.0.1.39,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0364,2026-12-12 10:39:39,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0365,2026-12-12 10:40:41,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0366,2026-12-12 10:41:20,IT-LAPTOP-14,R.Gilber,10.0.1.39,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0367,2026-12-12 10:41:31,IT-LAPTOP-14,R.Gilber,10.0.1.39,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0368,2026-12-12 10:42:09,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0369,2026-12-12 10:42:24,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0370,2026-12-12 10:42:34,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0371,2026-12-12 10:42:44,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0372,2026-12-12 10:42:48,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0373,2026-12-12 10:42:58,IT-LAPTOP-14,R.Gilber,10.0.1.39,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0374,2026-12-12 10:42:59,SALES-LAPTOP-09,K.Smith,10.0.1.27,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0375,2026-12-12 10:43:00,SALES-LAPTOP-09,K.Smith,10.0.1.27,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0376,2026-12-12 10:43:30,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0377,2026-12-12 10:43:46,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0378,2026-12-12 10:44:14,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0379,2026-12-12 10:45:52,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0380,2026-12-12 10:46:19,IT-LAPTOP-14,R.Gilber,10.0.1.39,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0381,2026-12-12 11:30:31,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0382,2026-12-12 11:30:33,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0383,2026-12-12 11:30:39,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0384,2026-12-12 11:30:50,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0385,2026-12-12 11:31:03,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0386,2026-12-12 11:31:52,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0387,2026-12-12 11:33:30,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0388,2026-12-12 11:34:45,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0389,2026-12-12 11:36:30,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0390,2026-12-12 11:36:41,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 80
+A0391,2026-12-12 11:38:40,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0392,2026-12-12 11:39:17,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0393,2026-12-12 11:40:14,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0394,2026-12-12 11:40:28,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0395,2026-12-12 11:41:54,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0396,2026-12-12 11:43:21,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0397,2026-12-12 11:45:15,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0398,2026-12-12 11:46:08,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0399,2026-12-12 11:46:12,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0400,2026-12-12 11:48:21,HR-LAPTOP-03,M.Murphy,10.0.1.37,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0401,2026-12-12 11:48:45,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0402,2026-12-12 11:49:14,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0403,2026-12-12 11:50:27,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0404,2026-12-12 11:50:40,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0405,2026-12-12 11:50:54,HR-LAPTOP-03,M.Murphy,10.0.1.37,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0406,2026-12-12 11:51:03,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0407,2026-12-12 11:51:45,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0408,2026-12-12 11:52:02,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0409,2026-12-12 11:53:43,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0410,2026-12-12 11:55:03,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0411,2026-12-12 11:56:49,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0412,2026-12-12 11:57:41,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0413,2026-12-12 11:58:32,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 22
+A0414,2026-12-12 12:02:34,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0415,2026-12-12 12:02:51,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0416,2026-12-12 12:04:49,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0417,2026-12-12 12:07:11,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0418,2026-12-12 12:09:06,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0419,2026-12-12 12:11:14,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0420,2026-12-12 12:11:36,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0421,2026-12-12 12:13:28,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0422,2026-12-12 12:14:18,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0423,2026-12-12 12:14:53,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0424,2026-12-12 12:15:40,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0425,2026-12-12 12:16:26,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0426,2026-12-12 12:19:22,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0427,2026-12-12 12:19:37,HR-LAPTOP-12,P.Novak,10.0.1.20,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0428,2026-12-12 12:21:28,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0429,2026-12-12 12:22:16,HR-LAPTOP-12,P.Novak,10.0.1.20,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0430,2026-12-12 12:24:18,FIN-LAPTOP-09,H.Adeyemi,10.0.1.48,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0431,2026-12-12 13:17:44,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0432,2026-12-12 13:23:47,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0433,2026-12-12 13:25:22,ENG-LAPTOP-10,R.Wright,10.0.1.31,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0434,2026-12-12 13:26:05,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0435,2026-12-12 13:26:16,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0436,2026-12-12 13:26:21,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0437,2026-12-12 13:26:24,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 80
+A0438,2026-12-12 13:26:42,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0439,2026-12-12 13:28:34,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0440,2026-12-12 13:31:19,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0441,2026-12-12 13:32:15,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0442,2026-12-12 13:34:22,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0443,2026-12-12 13:34:36,ENG-LAPTOP-10,R.Wright,10.0.1.31,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0444,2026-12-12 13:37:13,ENG-LAPTOP-10,R.Wright,10.0.1.31,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0445,2026-12-12 13:37:44,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0446,2026-12-12 13:39:47,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0447,2026-12-12 13:41:01,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0448,2026-12-12 13:41:03,HR-LAPTOP-06,D.Khan,10.0.1.19,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0449,2026-12-12 13:41:40,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0450,2026-12-12 13:42:01,ENG-LAPTOP-10,R.Wright,10.0.1.31,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0451,2026-12-12 13:42:04,ENG-LAPTOP-10,R.Wright,10.0.1.31,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0452,2026-12-12 13:42:35,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0453,2026-12-12 13:44:09,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0454,2026-12-12 13:44:26,HR-LAPTOP-06,D.Khan,10.0.1.19,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0455,2026-12-12 13:44:29,HR-LAPTOP-06,D.Khan,10.0.1.19,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0456,2026-12-12 13:44:54,ENG-LAPTOP-10,R.Wright,10.0.1.31,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0457,2026-12-12 13:46:05,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0458,2026-12-12 13:46:33,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0459,2026-12-12 13:49:00,HR-LAPTOP-06,D.Khan,10.0.1.19,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0460,2026-12-12 13:49:09,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0461,2026-12-12 13:49:18,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0462,2026-12-12 13:49:40,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0463,2026-12-12 13:49:46,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0464,2026-12-12 13:49:53,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0465,2026-12-12 13:49:55,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0466,2026-12-12 13:50:26,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0467,2026-12-12 13:52:34,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 443
+A0468,2026-12-12 13:52:39,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0469,2026-12-12 13:52:56,ENG-LAPTOP-10,R.Wright,10.0.1.31,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0470,2026-12-12 13:52:58,HR-LAPTOP-06,D.Khan,10.0.1.19,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0471,2026-12-12 13:53:12,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0472,2026-12-12 13:53:18,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0473,2026-12-12 13:54:08,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0474,2026-12-12 13:54:45,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0475,2026-12-12 13:54:56,ENG-LAPTOP-10,R.Wright,10.0.1.31,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0476,2026-12-12 13:55:00,SRV-BACKUP-01,svc_backup,10.0.2.12,,antivirus_detection,5,Execution,EICAR test file detected during scheduled AV self-test
+A0477,2026-12-12 13:55:00,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0478,2026-12-12 13:55:23,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0479,2026-12-12 13:56:20,HR-LAPTOP-06,D.Khan,10.0.1.19,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0480,2026-12-12 13:56:44,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0481,2026-12-12 13:56:59,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0482,2026-12-12 13:57:01,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0483,2026-12-12 13:57:26,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0484,2026-12-12 13:57:51,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0485,2026-12-12 13:59:22,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0486,2026-12-12 14:00:55,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0487,2026-12-12 14:01:18,HR-LAPTOP-06,D.Khan,10.0.1.19,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0488,2026-12-12 14:06:07,HR-LAPTOP-06,D.Khan,10.0.1.19,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0489,2026-12-12 14:52:34,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0490,2026-12-12 14:54:52,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0491,2026-12-12 14:55:29,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0492,2026-12-12 14:58:32,SALES-LAPTOP-14,P.Murphy,10.0.1.34,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0493,2026-12-12 14:58:33,SALES-LAPTOP-14,P.Murphy,10.0.1.34,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0494,2026-12-12 14:59:21,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0495,2026-12-12 14:59:58,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0496,2026-12-12 15:01:05,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0497,2026-12-12 15:01:53,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 22
+A0498,2026-12-12 15:02:52,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0499,2026-12-12 15:03:20,FIN-LAPTOP-03,R.Jones,10.0.1.23,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0500,2026-12-12 15:04:06,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0501,2026-12-12 15:04:19,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0502,2026-12-12 15:05:10,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0503,2026-12-12 15:05:32,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0504,2026-12-12 15:05:34,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0505,2026-12-12 15:06:02,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0506,2026-12-12 15:06:44,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0507,2026-12-12 15:07:13,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0508,2026-12-12 15:07:14,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0509,2026-12-12 15:07:48,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0510,2026-12-12 15:08:35,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0511,2026-12-12 15:09:17,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0512,2026-12-12 15:09:48,IT-LAPTOP-10,V.Osei,10.0.1.45,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0513,2026-12-12 15:10:09,FIN-LAPTOP-03,R.Jones,10.0.1.23,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0514,2026-12-12 15:11:40,SALES-LAPTOP-14,P.Murphy,10.0.1.34,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0515,2026-12-12 15:14:25,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0516,2026-12-12 15:14:49,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0517,2026-12-12 15:15:31,IT-LAPTOP-10,V.Osei,10.0.1.45,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0518,2026-12-12 15:16:02,IT-LAPTOP-10,V.Osei,10.0.1.45,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0519,2026-12-12 15:16:33,IT-LAPTOP-10,V.Osei,10.0.1.45,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0520,2026-12-12 15:17:06,IT-LAPTOP-10,V.Osei,10.0.1.45,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0521,2026-12-12 15:18:09,FIN-LAPTOP-03,R.Jones,10.0.1.23,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0522,2026-12-12 15:18:17,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0523,2026-12-12 15:18:27,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0524,2026-12-12 15:19:15,IT-LAPTOP-10,V.Osei,10.0.1.45,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0525,2026-12-12 15:19:31,IT-LAPTOP-10,V.Osei,10.0.1.45,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0526,2026-12-12 15:19:51,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 80
+A0527,2026-12-12 15:19:51,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 80
+A0528,2026-12-12 15:20:20,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0529,2026-12-12 15:20:38,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0530,2026-12-12 15:21:04,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0531,2026-12-12 15:22:49,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0532,2026-12-12 15:23:11,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0533,2026-12-12 15:23:51,HR-LAPTOP-07,A.Khan,10.0.1.43,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0534,2026-12-12 15:23:55,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0535,2026-12-12 15:24:55,HR-LAPTOP-07,A.Khan,10.0.1.43,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0536,2026-12-12 15:24:56,IT-LAPTOP-10,V.Osei,10.0.1.45,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0537,2026-12-12 15:25:32,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0538,2026-12-12 15:26:22,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0539,2026-12-12 15:26:58,HR-LAPTOP-07,A.Khan,10.0.1.43,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0540,2026-12-12 15:27:15,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0541,2026-12-12 15:27:26,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0542,2026-12-12 15:27:37,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0543,2026-12-12 15:27:40,ENG-LAPTOP-06,A.Novak,10.0.1.18,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0544,2026-12-12 15:28:03,HR-LAPTOP-07,A.Khan,10.0.1.43,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0545,2026-12-12 15:29:33,ENG-LAPTOP-06,A.Novak,10.0.1.18,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0546,2026-12-12 15:30:16,ENG-LAPTOP-06,A.Novak,10.0.1.18,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0547,2026-12-12 15:30:23,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0548,2026-12-12 15:30:57,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0549,2026-12-12 15:32:18,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0550,2026-12-12 15:32:26,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0551,2026-12-12 15:33:23,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0552,2026-12-12 15:34:14,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0553,2026-12-12 15:34:26,IT-LAPTOP-10,V.Osei,10.0.1.45,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0554,2026-12-12 15:34:29,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0555,2026-12-12 15:35:15,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0556,2026-12-12 15:35:27,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0557,2026-12-12 15:35:43,IT-LAPTOP-10,V.Osei,10.0.1.45,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0558,2026-12-12 15:35:43,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0559,2026-12-12 15:35:53,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 443
+A0560,2026-12-12 15:36:20,FIN-LAPTOP-13,A.Wright,10.0.1.22,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0561,2026-12-12 15:36:46,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0562,2026-12-12 15:36:57,FIN-LAPTOP-13,A.Wright,10.0.1.22,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0563,2026-12-12 15:37:13,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0564,2026-12-12 15:38:21,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0565,2026-12-12 15:38:41,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0566,2026-12-12 15:39:26,FIN-LAPTOP-13,A.Wright,10.0.1.22,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0567,2026-12-12 15:40:19,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0568,2026-12-12 15:40:36,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0569,2026-12-12 15:40:41,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0570,2026-12-12 15:41:28,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0571,2026-12-12 15:41:32,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0572,2026-12-12 15:42:01,FIN-LAPTOP-13,A.Wright,10.0.1.22,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0573,2026-12-12 15:42:49,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0574,2026-12-12 15:42:54,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0575,2026-12-12 15:43:19,ENG-LAPTOP-06,A.Novak,10.0.1.18,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0576,2026-12-12 15:43:38,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0577,2026-12-12 15:43:39,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0578,2026-12-12 15:45:34,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0579,2026-12-12 15:46:05,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0580,2026-12-12 15:46:14,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0581,2026-12-12 15:48:06,FIN-LAPTOP-13,A.Wright,10.0.1.22,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0582,2026-12-12 15:48:28,FIN-LAPTOP-13,A.Wright,10.0.1.22,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0583,2026-12-12 15:49:00,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0584,2026-12-12 15:49:12,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0585,2026-12-12 15:50:00,IT-LAPTOP-06,B.Moore,10.0.1.11,198.51.100.174,vpn_login_impossible_travel,2,Initial Access,VPN login from Minsk 40 minutes after a UK login
+A0586,2026-12-12 15:51:05,FIN-LAPTOP-13,A.Wright,10.0.1.22,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0587,2026-12-12 15:51:21,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0588,2026-12-12 15:52:06,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0589,2026-12-12 15:52:52,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0590,2026-12-12 15:53:12,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0591,2026-12-12 15:53:46,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0592,2026-12-12 15:54:59,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0593,2026-12-12 15:56:27,FIN-LAPTOP-13,A.Wright,10.0.1.22,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0594,2026-12-12 15:59:24,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0595,2026-12-12 15:59:31,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0596,2026-12-12 16:00:45,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0597,2026-12-12 16:01:36,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0598,2026-12-12 16:01:44,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0599,2026-12-12 16:01:45,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0600,2026-12-12 16:02:08,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0601,2026-12-12 16:03:54,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0602,2026-12-12 16:04:42,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0603,2026-12-12 16:05:16,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0604,2026-12-12 16:05:40,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0605,2026-12-12 16:05:44,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0606,2026-12-12 16:05:49,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0607,2026-12-12 16:05:51,IT-LAPTOP-09,N.Novak,10.0.1.15,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0608,2026-12-12 16:05:52,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0609,2026-12-12 16:05:55,IT-LAPTOP-09,N.Novak,10.0.1.15,,encrypted_archive_created,2,Exfiltration,"Password-protected archive of 4,200 files created"
+A0610,2026-12-12 16:06:03,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0611,2026-12-12 16:06:05,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0612,2026-12-12 16:06:05,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0613,2026-12-12 16:06:23,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0614,2026-12-12 16:06:26,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 22
+A0615,2026-12-12 16:06:38,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0616,2026-12-12 16:06:40,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0617,2026-12-12 16:06:40,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0618,2026-12-12 16:07:04,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0619,2026-12-12 16:07:37,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0620,2026-12-12 16:07:44,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0621,2026-12-12 16:07:46,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0622,2026-12-12 16:07:49,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0623,2026-12-12 16:08:12,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0624,2026-12-12 16:08:14,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0625,2026-12-12 16:08:20,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0626,2026-12-12 16:08:21,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0627,2026-12-12 16:08:31,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0628,2026-12-12 16:08:35,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0629,2026-12-12 16:08:55,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0630,2026-12-12 16:09:02,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0631,2026-12-12 16:09:24,SALES-LAPTOP-02,H.Santos,10.0.1.41,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0632,2026-12-12 16:09:30,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0633,2026-12-12 16:09:33,IT-LAPTOP-09,N.Novak,10.0.1.15,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0634,2026-12-12 16:09:35,SALES-LAPTOP-02,H.Santos,10.0.1.41,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0635,2026-12-12 16:09:36,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0636,2026-12-12 16:09:38,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0637,2026-12-12 16:09:55,SALES-LAPTOP-02,H.Santos,10.0.1.41,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0638,2026-12-12 16:10:00,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0639,2026-12-12 16:10:25,SALES-LAPTOP-02,H.Santos,10.0.1.41,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0640,2026-12-12 16:10:34,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0641,2026-12-12 16:10:49,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0642,2026-12-12 16:11:02,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0643,2026-12-12 16:11:10,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0644,2026-12-12 16:11:17,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0645,2026-12-12 16:11:31,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0646,2026-12-12 16:11:41,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0647,2026-12-12 16:12:03,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0648,2026-12-12 16:12:04,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0649,2026-12-12 16:12:17,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0650,2026-12-12 16:12:19,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0651,2026-12-12 16:12:19,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0652,2026-12-12 16:12:30,IT-LAPTOP-09,N.Novak,10.0.1.15,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0653,2026-12-12 16:12:44,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0654,2026-12-12 16:13:13,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0655,2026-12-12 16:13:21,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0656,2026-12-12 16:13:36,IT-LAPTOP-09,N.Novak,10.0.1.15,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0657,2026-12-12 16:13:49,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0658,2026-12-12 16:14:03,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0659,2026-12-12 16:14:03,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0660,2026-12-12 16:14:04,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0661,2026-12-12 16:14:35,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0662,2026-12-12 16:14:54,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0663,2026-12-12 16:14:59,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0664,2026-12-12 16:15:11,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0665,2026-12-12 16:15:11,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0666,2026-12-12 16:15:11,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0667,2026-12-12 16:15:15,IT-LAPTOP-09,N.Novak,10.0.1.15,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0668,2026-12-12 16:15:15,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0669,2026-12-12 16:15:37,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0670,2026-12-12 16:15:38,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0671,2026-12-12 16:15:39,IT-LAPTOP-09,N.Novak,10.0.1.15,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0672,2026-12-12 16:15:44,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0673,2026-12-12 16:15:49,IT-LAPTOP-09,N.Novak,10.0.1.15,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0674,2026-12-12 16:15:59,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0675,2026-12-12 16:16:00,IT-LAPTOP-09,N.Novak,10.0.1.15,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0676,2026-12-12 16:16:24,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 22
+A0677,2026-12-12 16:16:59,IT-LAPTOP-12,V.Jones,10.0.1.44,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0678,2026-12-12 16:17:01,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0679,2026-12-12 16:17:45,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0680,2026-12-12 16:18:41,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0681,2026-12-12 16:19:02,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0682,2026-12-12 16:19:05,SALES-LAPTOP-02,H.Santos,10.0.1.41,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0683,2026-12-12 16:19:06,SALES-LAPTOP-02,H.Santos,10.0.1.41,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0684,2026-12-12 16:19:08,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0685,2026-12-12 16:19:14,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0686,2026-12-12 16:19:23,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0687,2026-12-12 16:21:08,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0688,2026-12-12 16:21:18,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0689,2026-12-12 16:21:26,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0690,2026-12-12 16:21:28,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0691,2026-12-12 16:21:53,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 22
+A0692,2026-12-12 16:22:35,IT-LAPTOP-12,V.Jones,10.0.1.44,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0693,2026-12-12 16:22:41,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0694,2026-12-12 16:22:57,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0695,2026-12-12 16:23:58,SALES-LAPTOP-02,H.Santos,10.0.1.41,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0696,2026-12-12 16:24:00,IT-LAPTOP-06,B.Moore,10.0.1.11,,token_impersonation,2,Privilege Escalation,Process impersonated the SYSTEM token
+A0697,2026-12-12 16:25:04,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0698,2026-12-12 16:25:06,IT-LAPTOP-12,V.Jones,10.0.1.44,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0699,2026-12-12 16:25:26,IT-LAPTOP-12,V.Jones,10.0.1.44,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0700,2026-12-12 16:26:10,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0701,2026-12-12 16:26:23,SALES-LAPTOP-04,E.Berg,10.0.1.13,,mass_file_encryption,4,Impact,"18,000 files renamed with a .locked extension"
+A0702,2026-12-12 16:27:03,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0703,2026-12-12 16:27:50,IT-LAPTOP-12,V.Jones,10.0.1.44,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0704,2026-12-12 16:27:55,SALES-LAPTOP-02,H.Santos,10.0.1.41,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0705,2026-12-12 16:28:00,IT-LAPTOP-06,B.Moore,10.0.1.11,,kerberoast_burst,4,Credential Access,Unusual burst of Kerberos service ticket requests
+A0706,2026-12-12 16:30:35,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0707,2026-12-12 16:32:50,IT-LAPTOP-12,V.Jones,10.0.1.44,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0708,2026-12-12 16:34:03,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0709,2026-12-12 16:34:22,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0710,2026-12-12 16:34:36,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0711,2026-12-12 16:34:41,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0712,2026-12-12 16:35:06,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0713,2026-12-12 16:35:13,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0714,2026-12-12 16:36:29,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0715,2026-12-12 16:37:09,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0716,2026-12-12 16:38:52,ENG-LAPTOP-05,C.Jones,10.0.1.42,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0717,2026-12-12 16:39:33,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0718,2026-12-12 16:40:27,ENG-LAPTOP-05,C.Jones,10.0.1.42,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0719,2026-12-12 16:40:27,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0720,2026-12-12 16:41:43,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0721,2026-12-12 16:44:05,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0722,2026-12-12 16:44:14,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0723,2026-12-12 16:44:50,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0724,2026-12-12 16:44:57,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0725,2026-12-12 16:45:48,ENG-LAPTOP-05,C.Jones,10.0.1.42,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0726,2026-12-12 16:47:09,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0727,2026-12-12 16:50:00,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0728,2026-12-12 16:50:25,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 443
+A0729,2026-12-12 16:51:55,SALES-LAPTOP-04,E.Berg,10.0.1.13,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0730,2026-12-12 16:52:18,SALES-LAPTOP-04,E.Berg,10.0.1.13,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0731,2026-12-12 16:56:51,ENG-LAPTOP-05,C.Jones,10.0.1.42,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0732,2026-12-12 16:56:59,ENG-LAPTOP-05,C.Jones,10.0.1.42,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0733,2026-12-12 16:59:00,IT-LAPTOP-06,B.Moore,10.0.1.11,,encrypted_archive_created,2,Exfiltration,"Password-protected archive of 4,200 files created"
+A0734,2026-12-12 17:00:29,ENG-LAPTOP-05,C.Jones,10.0.1.42,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0735,2026-12-12 17:00:54,ENG-LAPTOP-05,C.Jones,10.0.1.42,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0736,2026-12-12 17:01:03,ENG-LAPTOP-05,C.Jones,10.0.1.42,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0737,2026-12-12 17:19:55,SALES-LAPTOP-03,C.Nora,10.0.1.49,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0738,2026-12-12 17:24:50,SALES-LAPTOP-03,C.Nora,10.0.1.49,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0739,2026-12-12 17:28:31,SALES-LAPTOP-03,C.Nora,10.0.1.49,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0740,2026-12-12 17:29:25,SALES-LAPTOP-03,C.Nora,10.0.1.49,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0741,2026-12-12 17:30:19,SALES-LAPTOP-03,C.Nora,10.0.1.49,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0742,2026-12-12 17:32:34,SALES-LAPTOP-03,C.Nora,10.0.1.49,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0743,2026-12-12 17:44:54,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0744,2026-12-12 17:50:57,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0745,2026-12-12 17:54:01,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0746,2026-12-12 17:54:20,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0747,2026-12-12 17:57:20,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0748,2026-12-12 17:57:50,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,port_scan,2,Discovery,Scanned 12 internal addresses on port 80
+A0749,2026-12-12 17:58:01,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0750,2026-12-12 17:58:16,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 443
+A0751,2026-12-12 17:58:44,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0752,2026-12-12 17:59:05,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0753,2026-12-12 17:59:22,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0754,2026-12-12 17:59:23,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0755,2026-12-12 17:59:33,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0756,2026-12-12 17:59:49,ENG-LAPTOP-07,L.Jones,10.0.1.36,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0757,2026-12-12 18:01:08,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0758,2026-12-12 18:01:22,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0759,2026-12-12 18:01:35,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 80
+A0760,2026-12-12 18:01:42,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0761,2026-12-12 18:02:01,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0762,2026-12-12 18:02:08,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0763,2026-12-12 18:02:13,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0764,2026-12-12 18:02:32,ENG-LAPTOP-07,L.Jones,10.0.1.36,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0765,2026-12-12 18:02:42,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0766,2026-12-12 18:03:11,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0767,2026-12-12 18:04:41,ENG-LAPTOP-07,L.Jones,10.0.1.36,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0768,2026-12-12 18:05:33,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0769,2026-12-12 18:05:51,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0770,2026-12-12 18:06:09,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0771,2026-12-12 18:06:42,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0772,2026-12-12 18:06:52,ENG-LAPTOP-07,L.Jones,10.0.1.36,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0773,2026-12-12 18:07:32,ENG-LAPTOP-07,L.Jones,10.0.1.36,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0774,2026-12-12 18:08:05,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0775,2026-12-12 18:08:13,ENG-LAPTOP-07,L.Jones,10.0.1.36,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0776,2026-12-12 18:08:30,ENG-LAPTOP-07,L.Jones,10.0.1.36,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0777,2026-12-12 18:08:36,ENG-LAPTOP-07,L.Jones,10.0.1.36,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0778,2026-12-12 18:09:31,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0779,2026-12-12 18:09:43,IT-LAPTOP-07,M.Wright,10.0.1.26,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0780,2026-12-12 18:10:07,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0781,2026-12-12 18:11:22,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0782,2026-12-12 18:11:50,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0783,2026-12-12 18:12:57,IT-LAPTOP-07,M.Wright,10.0.1.26,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0784,2026-12-12 18:12:59,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0785,2026-12-12 18:13:06,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0786,2026-12-12 18:14:08,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0787,2026-12-12 18:14:54,IT-LAPTOP-07,M.Wright,10.0.1.26,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0788,2026-12-12 18:15:52,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0789,2026-12-12 18:16:13,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0790,2026-12-12 18:16:47,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0791,2026-12-12 18:17:18,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0792,2026-12-12 18:18:11,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0793,2026-12-12 18:18:54,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0794,2026-12-12 18:19:25,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0795,2026-12-12 18:20:10,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0796,2026-12-12 18:21:27,IT-LAPTOP-07,M.Wright,10.0.1.26,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0797,2026-12-12 18:22:19,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 80
+A0798,2026-12-12 18:22:52,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0799,2026-12-12 18:23:02,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0800,2026-12-12 18:23:07,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0801,2026-12-12 18:23:09,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0802,2026-12-12 18:23:11,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0803,2026-12-12 18:23:43,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0804,2026-12-12 18:23:52,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0805,2026-12-12 18:23:54,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0806,2026-12-12 18:24:07,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0807,2026-12-12 18:24:12,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0808,2026-12-12 18:24:13,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0809,2026-12-12 18:24:45,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0810,2026-12-12 18:25:37,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0811,2026-12-12 18:26:01,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0812,2026-12-12 18:26:14,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0813,2026-12-12 18:26:39,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0814,2026-12-12 18:26:59,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0815,2026-12-12 18:27:08,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0816,2026-12-12 18:28:01,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0817,2026-12-12 18:28:23,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0818,2026-12-12 18:28:49,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0819,2026-12-12 18:29:20,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0820,2026-12-12 18:30:00,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0821,2026-12-12 18:30:12,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0822,2026-12-12 18:30:42,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0823,2026-12-12 18:30:54,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0824,2026-12-12 18:31:18,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0825,2026-12-12 18:31:24,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0826,2026-12-12 18:31:30,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0827,2026-12-12 18:31:41,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0828,2026-12-12 18:31:52,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0829,2026-12-12 18:32:08,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0830,2026-12-12 18:32:12,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0831,2026-12-12 18:32:15,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0832,2026-12-12 18:32:26,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0833,2026-12-12 18:32:52,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,port_scan,2,Discovery,Scanned 30 internal addresses on port 80
+A0834,2026-12-12 18:33:00,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0835,2026-12-12 18:33:22,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0836,2026-12-12 18:33:28,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0837,2026-12-12 18:33:37,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0838,2026-12-12 18:33:56,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0839,2026-12-12 18:34:08,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0840,2026-12-12 18:34:28,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0841,2026-12-12 18:34:43,FIN-LAPTOP-04,J.Smith,10.0.1.40,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0842,2026-12-12 18:34:56,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0843,2026-12-12 18:35:02,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0844,2026-12-12 18:35:10,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0845,2026-12-12 18:35:23,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0846,2026-12-12 18:35:26,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0847,2026-12-12 18:35:43,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0848,2026-12-12 18:36:02,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0849,2026-12-12 18:36:22,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0850,2026-12-12 18:36:23,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0851,2026-12-12 18:37:15,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0852,2026-12-12 18:37:49,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0853,2026-12-12 18:37:55,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0854,2026-12-12 18:37:58,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0855,2026-12-12 18:38:10,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0856,2026-12-12 18:38:11,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0857,2026-12-12 18:38:12,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0858,2026-12-12 18:38:16,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0859,2026-12-12 18:38:22,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0860,2026-12-12 18:38:23,FIN-LAPTOP-04,J.Smith,10.0.1.40,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0861,2026-12-12 18:39:49,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0862,2026-12-12 18:40:20,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0863,2026-12-12 18:40:54,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0864,2026-12-12 18:41:59,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0865,2026-12-12 18:44:17,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0866,2026-12-12 18:44:33,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0867,2026-12-12 18:45:03,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0868,2026-12-12 18:45:15,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0869,2026-12-12 18:46:04,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0870,2026-12-12 18:46:18,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0871,2026-12-12 18:47:07,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0872,2026-12-12 18:48:25,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0873,2026-12-12 18:48:39,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'social media'
+A0874,2026-12-12 18:49:24,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0875,2026-12-12 18:50:09,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0876,2026-12-12 18:50:29,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: teams_cache_clear.ps1
+A0877,2026-12-12 18:50:33,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0878,2026-12-12 18:50:49,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0879,2026-12-12 18:51:10,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0880,2026-12-12 18:53:37,SALES-LAPTOP-05,V.Wang,10.0.1.21,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0881,2026-12-12 18:54:10,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Leeds
+A0882,2026-12-12 18:54:25,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0883,2026-12-12 18:54:35,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0884,2026-12-12 18:54:51,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0885,2026-12-12 18:55:32,FIN-LAPTOP-10,B.Novak,10.0.1.33,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0886,2026-12-12 18:56:22,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0887,2026-12-12 18:56:37,FIN-LAPTOP-10,B.Novak,10.0.1.33,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0888,2026-12-12 18:57:42,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0889,2026-12-12 18:58:21,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0890,2026-12-12 19:01:08,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0891,2026-12-12 19:02:17,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0892,2026-12-12 19:02:31,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0893,2026-12-12 19:03:42,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0894,2026-12-12 19:06:10,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0895,2026-12-12 19:09:02,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0896,2026-12-12 19:09:46,SALES-LAPTOP-05,V.Wang,10.0.1.21,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0897,2026-12-12 19:10:32,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0898,2026-12-12 19:11:41,SALES-LAPTOP-05,V.Wang,10.0.1.21,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0899,2026-12-12 19:14:01,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0900,2026-12-12 19:14:54,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0901,2026-12-12 19:16:21,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0902,2026-12-12 19:20:58,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0903,2026-12-12 19:22:10,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0904,2026-12-12 19:26:49,SALES-LAPTOP-05,V.Wang,10.0.1.21,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0905,2026-12-12 19:43:18,HR-LAPTOP-10,J.Wright,10.0.1.47,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0906,2026-12-12 19:45:09,HR-LAPTOP-10,J.Wright,10.0.1.47,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0907,2026-12-12 19:45:14,HR-LAPTOP-10,J.Wright,10.0.1.47,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0908,2026-12-12 19:47:37,HR-LAPTOP-10,J.Wright,10.0.1.47,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0909,2026-12-12 19:49:53,HR-LAPTOP-10,J.Wright,10.0.1.47,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0910,2026-12-12 19:50:57,HR-LAPTOP-10,J.Wright,10.0.1.47,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0911,2026-12-12 20:35:41,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0912,2026-12-12 20:37:08,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0913,2026-12-12 20:37:59,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0914,2026-12-12 20:39:05,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0915,2026-12-12 20:39:35,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0916,2026-12-12 20:40:08,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0917,2026-12-12 20:40:18,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.10,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0918,2026-12-12 20:40:37,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0919,2026-12-12 20:40:47,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0920,2026-12-12 20:42:10,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0921,2026-12-12 20:42:18,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0922,2026-12-12 20:43:00,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0923,2026-12-12 20:43:01,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0924,2026-12-12 20:43:03,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.12,vpn_login_new_location,2,Initial Access,VPN login from Amsterdam
+A0925,2026-12-12 20:43:12,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0926,2026-12-12 20:43:16,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0927,2026-12-12 20:43:20,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0928,2026-12-12 20:43:20,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0929,2026-12-12 20:43:20,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0930,2026-12-12 20:43:52,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0931,2026-12-12 20:44:20,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0932,2026-12-12 20:44:21,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0933,2026-12-12 20:44:22,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0934,2026-12-12 20:44:29,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.12,unusual_dns_query,2,Command and Control,Lookup for newly registered domain cdn-upd8.net
+A0935,2026-12-12 20:45:24,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0936,2026-12-12 20:45:45,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0937,2026-12-12 20:46:24,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0938,2026-12-12 20:46:37,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0939,2026-12-12 20:46:39,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0940,2026-12-12 20:46:40,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0941,2026-12-12 20:46:40,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0942,2026-12-12 20:46:51,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0943,2026-12-12 20:46:53,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0944,2026-12-12 20:47:05,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0945,2026-12-12 20:47:28,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0946,2026-12-12 20:47:50,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0947,2026-12-12 20:47:55,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0948,2026-12-12 20:47:59,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 443
+A0949,2026-12-12 20:48:04,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0950,2026-12-12 20:48:56,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0951,2026-12-12 20:49:01,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0952,2026-12-12 20:49:05,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0953,2026-12-12 20:49:37,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0954,2026-12-12 20:49:45,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,port_scan,2,Discovery,Scanned 64 internal addresses on port 80
+A0955,2026-12-12 20:50:06,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0956,2026-12-12 20:50:07,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0957,2026-12-12 20:50:07,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0958,2026-12-12 20:50:34,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0959,2026-12-12 20:50:36,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0960,2026-12-12 20:50:42,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0961,2026-12-12 20:50:45,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0962,2026-12-12 20:51:12,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0963,2026-12-12 20:51:13,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A0964,2026-12-12 20:51:43,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: map_drives.ps1
+A0965,2026-12-12 20:51:44,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0966,2026-12-12 20:51:48,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0967,2026-12-12 20:51:56,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0968,2026-12-12 20:52:01,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0969,2026-12-12 20:52:02,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.13,vpn_login_new_location,2,Initial Access,VPN login from Lisbon
+A0970,2026-12-12 20:52:05,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0971,2026-12-12 20:52:07,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'file sharing'
+A0972,2026-12-12 20:52:25,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0973,2026-12-12 20:52:29,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.13,unusual_dns_query,2,Command and Control,Lookup for newly registered domain free-fonts.xyz
+A0974,2026-12-12 20:52:39,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0975,2026-12-12 20:53:02,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0976,2026-12-12 20:53:53,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0977,2026-12-12 20:54:01,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0978,2026-12-12 20:54:12,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0979,2026-12-12 20:54:13,ENG-LAPTOP-15,L.Gilber,10.0.1.35,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Dublin
+A0980,2026-12-12 20:54:18,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,failed_login,1,Credential Access,1 failed login to HR portal
+A0981,2026-12-12 20:54:25,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'streaming'
+A0982,2026-12-12 20:54:29,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,software_installed,1,Execution,Approved package '7zip' installed by software centre
+A0983,2026-12-12 20:54:31,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,software_installed,1,Execution,Approved package 'zoom' installed by software centre
+A0984,2026-12-12 20:54:58,ENG-LAPTOP-15,L.Gilber,10.0.1.35,10.0.0.5,usb_device_inserted,1,Initial Access,USB storage device connected
+A0985,2026-12-12 20:55:01,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0986,2026-12-12 20:55:50,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0987,2026-12-12 20:56:28,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.10,unusual_dns_query,2,Command and Control,Lookup for newly registered domain promo-deals.click
+A0988,2026-12-12 20:57:10,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,software_installed,1,Execution,Approved package 'vlc' installed by software centre
+A0989,2026-12-12 20:58:00,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0990,2026-12-12 21:01:33,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0991,2026-12-12 21:03:07,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to VPN gateway
+A0992,2026-12-12 21:07:46,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,suspicious_powershell,3,Execution,PowerShell script flagged by heuristic: printer_setup.ps1
+A0993,2026-12-12 21:08:09,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0994,2026-12-12 21:08:29,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to email server
+A0995,2026-12-12 21:08:31,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0996,2026-12-12 21:08:35,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.11,unusual_dns_query,2,Command and Control,Lookup for newly registered domain weather-now.app
+A0997,2026-12-12 21:09:27,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,failed_login,1,Credential Access,1 failed login to file share
+A0998,2026-12-12 21:09:52,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,software_installed,1,Execution,Approved package 'python3' installed by software centre
+A0999,2026-12-12 21:11:14,FIN-LAPTOP-16,M.Smith,10.0.1.30,10.0.0.5,blocked_website,2,Initial Access,Web proxy blocked category 'gambling'
+A1000,2026-12-12 21:11:24,FIN-LAPTOP-16,M.Smith,10.0.1.30,203.0.113.11,vpn_login_new_location,2,Initial Access,VPN login from Leeds

@@ -1,0 +1,28 @@
+{
+  "attacks": [
+    {
+      "stages": [
+        "Initial Access",
+        "Privilege Escalation",
+        "Credential Access",
+        "Exfiltration"
+      ],
+      "hosts": [
+        "IT-LAPTOP-06"
+      ],
+      "alert_ids": [
+        "A0585",
+        "A0696",
+        "A0705",
+        "A0733"
+      ],
+      "disguised_steps": []
+    }
+  ],
+  "loud_but_harmless": {
+    "host": "SRV-BACKUP-01",
+    "details": "EICAR test file detected during scheduled AV self-test"
+  },
+  "seed": 85816,
+  "level": "standard"
+}

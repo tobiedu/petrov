@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+decisions.csv
+answer_key.json
+scored.csv
+groups.csv
+alerts.csv 
+dshield_cache/
+ 
